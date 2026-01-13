@@ -8,6 +8,8 @@ requests==2.31.0
 beautifulsoup4==4.12.2
 lxml==4.9.3
 python-dotenv==1.0.0
+selenium==4.9.1
+webdriver-manager==3.8.6
 # Email service uses built-in smtplib (Gmail SMTP)
 APScheduler==3.10.4
 httpx==0.25.2
